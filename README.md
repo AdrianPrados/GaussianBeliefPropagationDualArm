@@ -58,4 +58,13 @@ The video with the solution is provided on [Youtube](https://youtu.be/4wB8RAer-k
 # Citation
 If you use this code, please quote our works :blush:
 
-In progress :construction_worker:
+```bibtex
+@inproceedings{prados2025coordination,
+  title={Coordination of Learned Decoupled Dual-Arm Tasks through Gaussian Belief Propagation},
+  author={Prados, Adrian and Espinoza, Gonzalo and Moreno, Luis and Barber, Ramon},
+  booktitle={2025 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},
+  pages={15917--15924},
+  year={2025},
+  organization={IEEE}
+}
+```
